@@ -4,7 +4,7 @@ import dashscope
 from dashscope import Generation
 
 # 直接从系统环境变量读取 API Key
-dashscope.api_key = "sk-2ff05b36c82d4026b19d326ce86a1d7e"
+dashscope.api_key = os.getenv("DASHSCOPE_API_KEY")
 
 # 使用标准的模型名称，如 qwen-plus
 MODEL_NAME = "qwen-plus" 
