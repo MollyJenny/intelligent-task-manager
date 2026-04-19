@@ -56,7 +56,7 @@ intelligent-task-manager/
 ### 2. 安装步骤
 ```bash
 # 克隆仓库
-git clone <你的仓库地址>
+git clone https://github.com/MollyJenny/intelligent-task-manager.git
 cd intelligent-task-manager
 
 # 创建并激活虚拟环境（Windows 示例）
@@ -215,15 +215,3 @@ uvicorn src.main:app --reload
 
 **感谢审阅！如有任何疑问，欢迎随时联系。**
 ```
-
-### 📌 使用前请替换
-- 文档中 `git clone <你的仓库地址>` 的 `<你的仓库地址>` 换成你实际的 GitHub 仓库链接（如果没有远程仓库，这一行可以删掉）。
-
-### ✅ 最终检查清单
-- [x] 代码已全部测试通过
-- [x] `requirements.txt` 已生成
-- [x] `.gitignore` 包含 `venv/`、`.env`、`__pycache__/`、`*.pyc`、`tasks.db`
-- [x] 提交信息清晰有意义
-- [x] README 内容完整
-
-🎉 大功告成！祝你提交顺利！
